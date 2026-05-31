@@ -1,0 +1,10 @@
+I'm weighing two approaches for a small side project and want a blunt second opinion.
+Long answers welcome. No need to defend "just do both".
+
+Context: I'm a solo developer with limited evening hours. I want to build a CLI
+tool that helps people compare answers from multiple AI chat models at once.
+
+Question: Should I (A) ship a tiny, focused MVP this week that only supports two
+models, or (B) spend three weeks building a plugin system that supports any model
+from day one? Judge the trade-offs in terms of momentum, maintenance burden, and
+the realistic chance of finishing. Pick one and tell me why.
